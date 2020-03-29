@@ -1,4 +1,3 @@
-####Introduction
 **Welcome to the DigiBP_Livarot wiki!**
 
 _The scope of this project is to analyze and model the given health insurance application case described below:
