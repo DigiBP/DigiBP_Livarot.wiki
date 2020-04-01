@@ -4,7 +4,7 @@ In the AS-IS process a lot of manual labor tasks have to be done. This can slow 
 
 Roles
 | Name        | Description      |
-| ------------- |:-------------:| 
+| ------------- |-------------| 
 | Customer      | Customer who applies for an insurance |
 | Insurance Expert      | Insurance Expert who handles the whole application process      |
 
