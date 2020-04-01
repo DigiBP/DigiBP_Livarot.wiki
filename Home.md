@@ -17,8 +17,7 @@ Every step requires activities or further sub-processes as well as decisions:
 * Decisions can take place on both process level (e.g. respectively, what to do after the appli- cation has been evaluated as complete) and activity level (e.g. all the rules that need to be applied in the application assessment activity).
 
 #### AS-IS
-Firstly, the AS-IS process was modelled and to be able to analyze the different **pain points**, and **improvements**,
-that can be introduced in terms of digitization.
+Firstly, the AS-IS process was modelled to be able to analyse the different **pain points**. Several **improvements** were identified to address the different **pain points**.
 More information can be found here: LINK TO AS-IS PAGE
 
 #### TO-BE
@@ -28,4 +27,4 @@ less human interaction as needed.
 More information can be found here: LINK TO TO-BE PAGE
 
 #### Conclusion
-
+TODO
