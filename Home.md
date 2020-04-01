@@ -18,13 +18,13 @@ Every step requires activities or further sub-processes as well as decisions:
 
 #### AS-IS
 Firstly, the AS-IS process was modelled to be able to analyse the different **pain points**. Several **improvements** were identified to address the different **pain points**.
-More information can be found here: LINK TO AS-IS PAGE
+More information can be found here: [AS-IS](https://github.com/DigiBP/DigiBP_Livarot/wiki/AS-IS)
 
 #### TO-BE
 Next, the AS-IS process will be improved within several iterations with the goal to remove as many 
 non-digital and painful steps as possible. This will lead to an almost fully digital process with
 less human interaction as needed.
-More information can be found here: LINK TO TO-BE PAGE
+More information can be found here: [TO-BE](https://github.com/DigiBP/DigiBP_Livarot/wiki/TO-BE)
 
 #### Conclusion
 TODO
