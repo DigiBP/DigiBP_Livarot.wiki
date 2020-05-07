@@ -1,6 +1,6 @@
 In the AS-IS process a lot of manual labor tasks have to be done. This can slow down the process significantly and is a source of possible failures.
 
-![AS-IS BPMN](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/Healthcare_Insurance_Application_AS-IS-Basic.png)
+![AS-IS BPMN](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/examples/AS_IS.png)
 
 **Roles**
 | Name        | Description      |
