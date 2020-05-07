@@ -10,7 +10,62 @@ In the AS-IS process a lot of manual labor tasks have to be done. This can slow 
 
 
 The following list show all the obvious **pain points** that should be addressed in the improvements (ordered by potential for improvement):
-* Assess application
-* Prepare contractual papers
-* Check for missing information
-* Request missing information
+* Pain points within the AS-IS process by the time of
+
+1.	Search for appropriate and fill out the insurance application 
+-	How does the customer know which insurance type suits him?
+-	A customer might misunderstand input-fields or forget the fields
+-	A customer might enter an invalid value such as in age field: "Twenty" instead of "20"
+
+2.	Sending information
+-	Everything needs to be completed manually, for instance: meeting the consultant in person.
+-	Communication is tiresome and not immediate
+
+3.	Noticing missing information and filling in the missing information
+-	Customers need to figure out why and what is the information is missing
+-	Chances that the client will make further mistake persist
+-	Not client user-friendly way of communication
+-	Lack of efficiency to proceed with the application
+
+4.	Insurer received application
+-	Everything needs to be completed manually, for instance: meeting the consultant in person.
+-	Communication is tiresome and not immediate
+
+5.	Checking for missing information
+-	The consultant has to check whether an application is completed
+-	Verify whether correct values have been provided (a digital concierge service to build up a connection with public authority is required for verification) 
+-	Data authenticity is required in this stage to prevent an unauthentic application
+
+6.	Requesting missing information takes time and reduce the efficiency in completing the application process
+
+7.	Informing the customer about the status of their application nowadays still very manual. It takes time and occupying staff capacity to carry out productive tasks
+
+8.	In the case of missing information, the application needs to be sent back to the customer. On one hand, it provides an obscure feeling for the client and at the same time, chances for further mistakes given will be high.
+
+9.	In case an application is ready for assessment, pain points for AS-IS process are
+-	The consultant is required to be up to date regarding the policy
+-	Humans errors are inevitable
+-	Assessment's capacity from the human is limited, they cannot handle various policy at the same time and it's prone to error.
+
+10.	In case of application rejection, informing a customer about the status of their application nowadays still very manual. It takes time and occupying staff capacity to carry out productive tasks.
+
+11.	Create an alternative offer whereby
+-	An insurer has no insight on how high is the interest from the customer regarding the alternative offer
+-	It takes time for the consultant to create the alternative offer
+-	The consultant need to arrange a meeting with the customer to go through the offer
+
+12.	In case of application rejection, informing a customer about the status of their application nowadays still very manual. It takes time and occupying staff capacity to carry out productive tasks.
+
+13.	By the time when the client received rejection and the alternative offer, he or she is very unsure about the reason why the application has been rejected and what the changes are in the alternative offer. In the AS-IS process, this step is challenging since it's very manual and time consuming to follow up with the applicant.
+
+14.	In case the application has been received, assessed, and accepted, a physical contract needed to be printed and sent to the applicant.
+
+15.	It takes time again to inform the applicant that the contract is on the way. There will be also chances that the applicant is not sure anymore whether they really would like to close the deal.
+
+16.	As long as the physical document has been sent and on the way to a customer, the insurer is missing information when and whether the customer will receive and sign the contract.
+
+17.	Pain points here for the insurer are critical, we can't keep track of client activities unless we put in a lot of time effort. At the same time, we don't build up customer relationship here due to missing marketing activities by no easy access to electronic customer-files
+
+18.	Last but not least, the missing tracking tool on when or whether the client will sign the contract and send it back to the insurer for final registration is questionable. There can be chances that the client will never sign and return the contract.  
+
+
