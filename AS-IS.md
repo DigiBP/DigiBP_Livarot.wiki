@@ -12,10 +12,10 @@ In the AS-IS process a lot of manual labor tasks have to be done. This can slow 
 The following list show all the obvious **pain points** that should be addressed in the improvements (ordered by potential for improvement):
 * Pain points within the AS-IS process by the time of
 
-1.	Search for appropriate and fill out the insurance application 
--	How does the customer know which insurance type suits him?
--	A customer might misunderstand input-fields or forget the fields
--	A customer might enter an invalid value such as in age field: "Twenty" instead of "20"
+1. Search for appropriate and fill out the insurance application 
+* How does the customer know which insurance type suits him?
+* A customer might misunderstand input-fields or forget the fields
+* A customer might enter an invalid value such as in age field: "Twenty" instead of "20"
 
 2.	Sending information
 -	Everything needs to be completed manually, for instance: meeting the consultant in person.
