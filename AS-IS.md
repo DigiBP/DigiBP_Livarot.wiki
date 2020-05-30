@@ -47,7 +47,7 @@ The following list show all the obvious **pain points** that should be addressed
 
 8.	In the case of missing information, the application needs to be sent back to the customer. On one hand, it provides an obscure feeling for the client and at the same time, chances for further mistakes given will be high.
 
-![ppt_9_12](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/examples/Painpoint9_12.png)
+![ppt_9_12](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/examples/Painpoints9_12.png)
 
 9.	In case an application is ready for assessment, pain points for AS-IS process are
 -	The consultant is required to be up to date regarding the policy
