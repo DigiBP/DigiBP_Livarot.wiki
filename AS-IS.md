@@ -64,8 +64,10 @@ The following list show all the obvious **pain points** that should be addressed
 
 12.	In case of application rejection, informing a customer about the status of their application nowadays still very manual. It takes time and occupying staff capacity to carry out productive tasks.
 
+![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP13.png)
 
 13.	By the time when the client received rejection and the alternative offer, he or she is very unsure about the reason why the application has been rejected and what the changes are in the alternative offer. In the AS-IS process, this step is challenging since it's very manual and time consuming to follow up with the applicant.
+
 
 
 14.	In case the application has been received, assessed, and accepted, a physical contract needed to be printed and sent to the applicant.
