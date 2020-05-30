@@ -74,12 +74,13 @@ The following list show all the obvious **pain points** that should be addressed
 
 15.	It takes time again to inform the applicant that the contract is on the way. There will be also chances that the applicant is not sure anymore whether they really would like to close the deal.
 
-
+![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP16_17.png)
 
 16.	As long as the physical document has been sent and on the way to a customer, the insurer is missing information when and whether the customer will receive and sign the contract.
 
 
 17.	Pain points here for the insurer are critical, we can't keep track of client activities unless we put in a lot of time effort. At the same time, we don't build up customer relationship here due to missing marketing activities by no easy access to electronic customer-files
+
 
 
 18.	Last but not least, the missing tracking tool on when or whether the client will sign the contract and send it back to the insurer for final registration is questionable. There can be chances that the client will never sign and return the contract.  
