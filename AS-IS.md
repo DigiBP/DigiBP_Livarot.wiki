@@ -27,6 +27,7 @@ The following list show all the obvious **pain points** that should be addressed
 -	Not client user-friendly way of communication
 -	Lack of efficiency to proceed with the application
 
+![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP4_7.png)
 
 4.	Insurer received application
 -	Everything needs to be completed manually, for instance: meeting the consultant in person.
