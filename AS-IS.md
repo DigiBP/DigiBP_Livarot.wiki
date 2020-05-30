@@ -68,11 +68,12 @@ The following list show all the obvious **pain points** that should be addressed
 
 13.	By the time when the client received rejection and the alternative offer, he or she is very unsure about the reason why the application has been rejected and what the changes are in the alternative offer. In the AS-IS process, this step is challenging since it's very manual and time consuming to follow up with the applicant.
 
-
+![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP14_15.png)
 
 14.	In case the application has been received, assessed, and accepted, a physical contract needed to be printed and sent to the applicant.
 
 15.	It takes time again to inform the applicant that the contract is on the way. There will be also chances that the applicant is not sure anymore whether they really would like to close the deal.
+
 
 
 16.	As long as the physical document has been sent and on the way to a customer, the insurer is missing information when and whether the customer will receive and sign the contract.
