@@ -15,6 +15,8 @@ The following list show all the obvious **pain points** that should be addressed
 ![AS-IS BPMN]
 (https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/examples/Painpoints1_3.png)
 
+![pp1_3](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/examples/Painpoints1_3.png)
+
 1. Search for appropriate and fill out the insurance application 
 * How does the customer know which insurance type suits him?
 * A customer might misunderstand input-fields or forget the fields
