@@ -14,6 +14,7 @@ The following list show all the obvious **pain points** that should be addressed
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP1_3.png)
 
+
 1. Search for appropriate and fill out the insurance application 
 * How does the customer know which insurance type suits him?
 * A customer might misunderstand input-fields or forget the fields
@@ -31,6 +32,7 @@ The following list show all the obvious **pain points** that should be addressed
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP4_7.png)
 
+
 4.	Insurer received application
 -	Everything needs to be completed manually, for instance: meeting the consultant in person.
 -	Communication is tiresome and not immediate
@@ -46,9 +48,11 @@ The following list show all the obvious **pain points** that should be addressed
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP_8.png)
 
+
 8.	In the case of missing information, the application needs to be sent back to the customer. On one hand, it provides an obscure feeling for the client and at the same time, chances for further mistakes given will be high.
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP_9_12.png)
+
 
 9.	In case an application is ready for assessment, pain points for AS-IS process are
 -	The consultant is required to be up to date regarding the policy
@@ -66,9 +70,11 @@ The following list show all the obvious **pain points** that should be addressed
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP13.png)
 
+
 13.	By the time when the client received rejection and the alternative offer, he or she is very unsure about the reason why the application has been rejected and what the changes are in the alternative offer. In the AS-IS process, this step is challenging since it's very manual and time consuming to follow up with the applicant.
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP14_15.png)
+
 
 14.	In case the application has been received, assessed, and accepted, a physical contract needed to be printed and sent to the applicant.
 
@@ -76,12 +82,14 @@ The following list show all the obvious **pain points** that should be addressed
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP16_17.png)
 
+
 16.	As long as the physical document has been sent and on the way to a customer, the insurer is missing information when and whether the customer will receive and sign the contract.
 
 
 17.	Pain points here for the insurer are critical, we can't keep track of client activities unless we put in a lot of time effort. At the same time, we don't build up customer relationship here due to missing marketing activities by no easy access to electronic customer-files
 
-![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP_18.png)
+![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP18.png)
+
 
 18.	Last but not least, the missing tracking tool on when or whether the client will sign the contract and send it back to the insurer for final registration is questionable. There can be chances that the client will never sign and return the contract.  
 
