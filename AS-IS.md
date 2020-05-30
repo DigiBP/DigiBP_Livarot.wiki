@@ -12,6 +12,8 @@ In the AS-IS process a lot of manual labor tasks have to be done. This can slow 
 The following list show all the obvious **pain points** that should be addressed in the improvements (ordered by potential for improvement):
 * Pain points within the AS-IS process by the time of
 
+
+
 1. Search for appropriate and fill out the insurance application 
 * How does the customer know which insurance type suits him?
 * A customer might misunderstand input-fields or forget the fields
@@ -27,6 +29,8 @@ The following list show all the obvious **pain points** that should be addressed
 -	Not client user-friendly way of communication
 -	Lack of efficiency to proceed with the application
 
+
+
 4.	Insurer received application
 -	Everything needs to be completed manually, for instance: meeting the consultant in person.
 -	Communication is tiresome and not immediate
@@ -40,7 +44,11 @@ The following list show all the obvious **pain points** that should be addressed
 
 7.	Informing the customer about the status of their application nowadays still very manual. It takes time and occupying staff capacity to carry out productive tasks
 
+
+
 8.	In the case of missing information, the application needs to be sent back to the customer. On one hand, it provides an obscure feeling for the client and at the same time, chances for further mistakes given will be high.
+
+
 
 9.	In case an application is ready for assessment, pain points for AS-IS process are
 -	The consultant is required to be up to date regarding the policy
@@ -56,11 +64,17 @@ The following list show all the obvious **pain points** that should be addressed
 
 12.	In case of application rejection, informing a customer about the status of their application nowadays still very manual. It takes time and occupying staff capacity to carry out productive tasks.
 
+
+
 13.	By the time when the client received rejection and the alternative offer, he or she is very unsure about the reason why the application has been rejected and what the changes are in the alternative offer. In the AS-IS process, this step is challenging since it's very manual and time consuming to follow up with the applicant.
+
+
 
 14.	In case the application has been received, assessed, and accepted, a physical contract needed to be printed and sent to the applicant.
 
 15.	It takes time again to inform the applicant that the contract is on the way. There will be also chances that the applicant is not sure anymore whether they really would like to close the deal.
+
+
 
 16.	As long as the physical document has been sent and on the way to a customer, the insurer is missing information when and whether the customer will receive and sign the contract.
 
