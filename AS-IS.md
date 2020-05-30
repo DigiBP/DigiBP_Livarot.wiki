@@ -44,6 +44,7 @@ The following list show all the obvious **pain points** that should be addressed
 
 7.	Informing the customer about the status of their application nowadays still very manual. It takes time and occupying staff capacity to carry out productive tasks
 
+![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP_8.png)
 
 8.	In the case of missing information, the application needs to be sent back to the customer. On one hand, it provides an obscure feeling for the client and at the same time, chances for further mistakes given will be high.
 
