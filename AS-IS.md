@@ -12,6 +12,8 @@ In the AS-IS process a lot of manual labor tasks have to be done. This can slow 
 The following list show all the obvious **pain points** that should be addressed in the improvements (ordered by potential for improvement):
 * Pain points within the AS-IS process by the time of
 
+![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP1_3.png)
+
 1. Search for appropriate and fill out the insurance application 
 * How does the customer know which insurance type suits him?
 * A customer might misunderstand input-fields or forget the fields
