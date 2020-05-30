@@ -81,7 +81,7 @@ The following list show all the obvious **pain points** that should be addressed
 
 17.	Pain points here for the insurer are critical, we can't keep track of client activities unless we put in a lot of time effort. At the same time, we don't build up customer relationship here due to missing marketing activities by no easy access to electronic customer-files
 
-
+![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP_18.png)
 
 18.	Last but not least, the missing tracking tool on when or whether the client will sign the contract and send it back to the insurer for final registration is questionable. There can be chances that the client will never sign and return the contract.  
 
