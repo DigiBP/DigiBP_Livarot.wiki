@@ -1,4 +1,4 @@
-In the AS-IS process a lot of manual labor tasks have to be done. This can slow down the process significantly and is a source of possible failures.
+In the AS-IS process a lot of manual labor tasks have to be done and are even less technical, than represented in the AS-IS-BPMN-Process smulated here. This can slow down the process significantly and is a source of possible failures.
 
 ![AS-IS BPMN](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/examples/AS_IS.png)
 
