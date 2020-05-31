@@ -15,10 +15,10 @@ The following list shows all the obvious **pain points** that exist and can be a
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP1_3.png)
 
 
-1. Search for appropriate and fill out the insurance application 
-* How does the customer know which insurance type suits him?
-* A customer might misunderstand input-fields or forget the fields
-* A customer might enter an invalid value such as in age field: "Twenty" instead of "20"
+1. Search for the appropriate insurance type and fill out the insurance application 
+- How does the customer know which insurance types exist an which one suits him?
+- A customer might misunderstand what to input into fields or forgets to fill out fields
+- A customer might enter an invalid value such as letters in an age field: "Twenty" instead of "20"
 
 2.	Sending information
 -	Everything needs to be completed manually, for instance: meeting the consultant in person.
