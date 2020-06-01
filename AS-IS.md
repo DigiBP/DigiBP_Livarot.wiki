@@ -12,7 +12,7 @@ In the AS-IS process a lot of manual labor tasks have to be done and are even le
 The following list shows all the obvious **pain points** (excluding **improvements* that exist and can be addressed in the improvements (ordered by potential for improvement):
 * Pain points within the AS-IS process by the time of
 
-Improvements are further, not-yet identified pain-points or points of "quality of life improvements". Since this AS-IS process represents exisiting issues, "quality of life improvements" are seen as additional points whose are to be found on the [*TO-BE Wiki-Page*](https://github.com/DigiBP/DigiBP_Livarot/wiki/TO-BE).
+Improvements are further, not-yet identified pain-points or points of "quality of life improvements". Since this AS-IS process represents the existing state, "quality of life improvements" are seen as additional points whom are placed on the [*TO-BE Wiki-Page*](https://github.com/DigiBP/DigiBP_Livarot/wiki/TO-BE).
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP1_3.png)
 
