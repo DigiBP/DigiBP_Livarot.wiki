@@ -6,7 +6,7 @@ In the AS-IS process a lot of manual labor tasks have to be done and are even le
 | Name        | Description      |
 | ------------- |-------------| 
 | Customer      | Customer who applies for an insurance |
-| Insurance Expert      | Insurance Expert who handles the whole application process      |
+| Insurance Consultant      | Insurance Expert(s) with extensive knowledge about the field, whome handles the whole application process on the company side      |
 
 
 The following list shows all the obvious **pain points** that exist and can be addressed in the improvements (ordered by potential for improvement):
@@ -14,7 +14,7 @@ The following list shows all the obvious **pain points** that exist and can be a
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP1_3.png)
 
-**Edit Note: Image needs to be adapted regarding the numbers. "Generate business key" is not relevant for the busin ess process. THat step is only needed to let it run on the server**
+**Edit Note: Image needs to be adapted regarding the numbers. "Generate business key" is not relevant for the busin ess process. That step is only needed to let it run on the server**
 
 1. Search for the appropriate insurance type and fill out the insurance application 
 - 	How does the customer know which insurance types exist an which one suits him?
@@ -26,17 +26,12 @@ The following list shows all the obvious **pain points** that exist and can be a
 -	Communication is tiresome for the customer and not immediate
 - 	The transportation of the application (Postal Service) or visting a company location might generate costs 
 
-3.	Noticing missing information and filling in the missing information
--	Customers need to figure out why and what is the information is missing
--	Chances that the client will make further mistake persist
--	Not client user-friendly way of communication
--	Lack of efficiency to proceed with the application
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP4_7.png)
 
 
-4.	Insurer received application
--	Everything needs to be completed manually, for instance: meeting the consultant in person.
+4.	Insurer receives application
+-	Everything needs to be completed manually, for instance: personal meetings, exchange via mail or other ways of communication.
 -	Communication is tiresome and not immediate
 
 5.	Checking for missing information
@@ -51,7 +46,13 @@ The following list shows all the obvious **pain points** that exist and can be a
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP_8.png)
 
 
-8.	In the case of missing information, the application needs to be sent back to the customer. On one hand, it provides an obscure feeling for the client and at the same time, chances for further mistakes given will be high.
+8a.	Noticing missing information and filling in the missing information
+-	Customers need to figure out why and what is the information is missing
+-	Chances that the client will make further mistake persist
+-	Not client user-friendly way of communication
+-	Lack of efficiency to proceed with the application
+
+8b.	In the case of missing information, the application needs to be sent back to the customer. On one hand, it provides an obscure feeling for the client and at the same time, chances for further mistakes given will be high.
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP_9_12.png)
 
