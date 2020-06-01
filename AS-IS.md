@@ -1,6 +1,6 @@
 In the AS-IS process a lot of manual labor tasks have to be done and are even less technical, than represented in the AS-IS-BPMN-Process smulated here. This can slow down the process significantly and is a source of possible failures. There are further points of loss of time and loss of revenue, which can not be directly be shown in the process. Whenever the process continues to the next step or even changes pools, there is a time delay to be expected of at least some minutes, which can strech up to days. Especially when switching pools, which most often means postal services have to be included, the communication is delayed by hours to days. 
 
-Almost the whole process can be interpreted as an manual labor process - which, for simulation and optimization purposes, is made runnable on an IT-system. [An example for such a IT-System and tutorail can be found here.](https://github.com/DigiBP/digibp.github.io/wiki/Deployment-To-Heroku)
+Almost the whole process can be interpreted as an manual labor process - which, for simulation and optimization purposes, is made runnable on an IT-system. [An example for such a IT-System and a tutorial can be found here.](https://github.com/DigiBP/digibp.github.io/wiki/Deployment-To-Heroku)
 
 ![AS-IS BPMN](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/examples/AS_IS.png)
 
