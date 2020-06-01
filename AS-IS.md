@@ -1,4 +1,4 @@
-In the AS-IS process a lot of manual labor tasks have to be done and are even less technical, than represented in the AS-IS-BPMN-Process smulated here. This can slow down the process significantly and is a source of possible failures. There are further points of loss of time and loss of revenue, which can not be directly be shown in the process. Whenever the process continues to the next step or even changes pools, there is a time delay to be expected of at least some minutes, which can strech up to days. Especially when switching pools, which most often means postal services have to be included, the communication is delayed by hours to days. 
+In the AS-IS process a lot of manual labor tasks have to be done and are even less technical, than represented in the AS-IS-BPMN-Process smulated here. This can slow down the process significantly and is a source of possible failures. There are further points of loss of time and loss of revenue, which can not be directly be shown in the process. Whenever the process continues to the next step or even changes pools, there is a time delay to be expected of at least some minutes, which can strech up to days. Especially when switching pools, which most often means postal services have to be included, the communication is delayed by hours to days and there is a common lack of communication and updates on the situation between the parties. 
 
 Almost the whole process can be interpreted as an manual labor process - which, for simulation and optimization purposes, is made runnable on an IT-system. [An example for such a IT-System and a tutorial can be found here.](https://github.com/DigiBP/digibp.github.io/wiki/Deployment-To-Heroku)
 
@@ -82,26 +82,41 @@ Improvements are further, not-yet identified pain-points or points of "quality o
 -	In the case of an complaint, it is difficult to retrace the decisio, as the stepts to the decision weren't properly traced if at all
 
 11.	Alternative is offered
--	There exist cases, where the insurance consultant can't allow the initially desired insurance type, but another type according to the risk group of the customer
--	Create an alternative offer whereby
--	An insurer has no insight on how high is the interest from the customer regarding the alternative offer
--	It takes time for the consultant to create the alternative offer
--	The consultant need to arrange a meeting with the customer to go through the offer
+-	There exist cases, where the insurance consultant can't allow the customer to receive the initially desired insurance type, but another type according to the risk group of the customer can be offered
+-	In this situation, the consultant needs to decide which insurance type is fitting, according to her or his expertise and create an alternative offert
+-	The problem is, this process can be time consuming
+-	The insurance consultant further does not now any more information about the customer, beyond what is available in written, physical documentation, which is prone to previous, human errors. 
+-	The consultant lastly needs to arrange a meeting with the customer to go through the offer - the organisation of this meeting can be time consuming and potentially costly for the company
 
 12.	Acceptance of the application
--	In case of application rejection, informing a customer about the status of their application nowadays still very manual. It takes time and occupying staff capacity to carry out productive tasks.
+-	In case of the acceptance of an application, the customer needs to be manually informed
+-	This process can consume time and cost, as well as occupy staff
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP13.png)
 
 
-13.	By the time when the client received rejection and the alternative offer, he or she is very unsure about the reason why the application has been rejected and what the changes are in the alternative offer. In the AS-IS process, this step is challenging since it's very manual and time consuming to follow up with the applicant.
+13a.	Alternative offer - Decision if contract is accepted
+-	If an alternative offer is offered to the customer, the cusomer first needs to be contacted
+-	After the initial contact, the customer needs to decide wether she or he accepts the offer or not
+-	This decisions must then be manually send back to the insurance company
+By the time when the client received rejection and the alternative offer, he or she is very unsure about the reason why the application has been rejected and what the changes are in the alternative offer. In the AS-IS process, this step is challenging since it's very manual and time consuming to follow up with the applicant.
+
+13b. Acceptance or rejection of applications
+-	Ether if the application is accepted or rejected, in both sitations, the customer needs to be informed
+-	This happens generally via postal services and requires time
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP14_15.png)
 
 
-14.	In case the application has been received, assessed, and accepted, a physical contract needed to be printed and sent to the applicant.
+14.	Prepare contractual papers
+-	In the case of an accepted application (company side) or accepted counter offer (alternative offer accepted by customer), the contractual paperwork needs to be done
+-	This manual step is still prone to human errors and not IT-systems are available for guidance
+-	The contract needs to be printed into a physical form
 
-15.	It takes time again to inform the applicant that the contract is on the way. There will be also chances that the applicant is not sure anymore whether they really would like to close the deal.
+15.	Contract send to customer
+-	After the preparation of the contractual paperwork, the papers need to be send to the customer
+-	This means, there as an additional time delay for the customer
+-	Following this, the time delays could creat unhappy customers and lost of current and future leads
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP16_17.png)
 
