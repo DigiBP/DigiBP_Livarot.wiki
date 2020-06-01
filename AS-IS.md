@@ -121,14 +121,20 @@ By the time when the client received rejection and the alternative offer, he or 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP16_17.png)
 
 
-16.	As long as the physical document has been sent and on the way to a customer, the insurer is missing information when and whether the customer will receive and sign the contract.
+16.	Contract received
+-	At the end, the customer received the contractual papers in physical form
+-	The insurance company however, does not know for sure, if the customer received the documents, which might be relevant in legal- or insurance-situations. Since this is the speciality of the company, this is a very relevant point
+-	There is also a lack of signatures, as proof that the customer has actually accepted the contract. This can be extremely questionable, as there can be situations, where customers don't sign the contracts and and different, legal interpretations of the situation arise
 
-
-17.	Pain points here for the insurer are critical, we can't keep track of client activities unless we put in a lot of time effort. At the same time, we don't build up customer relationship here due to missing marketing activities by no easy access to electronic customer-files
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP18.png)
 
+17./18.	End point
+-	There is no proper storage for customer data
+-	The lack of records for customers, at least in a digital form, creates risks to the company
+-	Additionally, there is a lot of lost potential for marketing, increased customer relationships, additional gains and potential for company development through gathered knowledge
 
-18.	Last but not least, the missing tracking tool on when or whether the client will sign the contract and send it back to the insurer for final registration is questionable. There can be chances that the client will never sign and return the contract.  
+
+ 
 
 
