@@ -52,13 +52,17 @@ Improvements are further, not-yet identified pain-points or points of "quality o
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP_8.png)
 
 
-8a.	Noticing missing information and filling in the missing information
--	Customers need to figure out why and what is the information is missing
--	Chances that the client will make further mistake persist
--	Not client user-friendly way of communication
--	Lack of efficiency to proceed with the application
+8a.	Notice received about what is missing
+-	In the case of missing information, customers are informed by the company and the application needs to be sent back to the csutomer.
+-	The information includes which information isn missing, incomplete or wrong and needs to be adapted
+-	Since this information might be confusing and there is no guarantee, that an representative of the company can assis the customer at the time, the customers needs to figure out what exactly is wrong
+-	This process step and way of communicating is not user- nor customer-friendly 
+-	THere is a huge lack of efficiency and time as well as opportunity to generate value is wasted
 
-8b.	In the case of missing information, the application needs to be sent back to the customer. On one hand, it provides an obscure feeling for the client and at the same time, chances for further mistakes given will be high.
+8b.	Fill out missing information
+-	There is a chance, that the client will make further mistake 
+-	Customers might get irritated and confused
+-	There is a reasonable risk, that potential clients will go to the competition at this point
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP_9_12.png)
 
