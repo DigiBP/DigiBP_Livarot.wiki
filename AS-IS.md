@@ -37,13 +37,17 @@ Improvements are further, not-yet identified pain-points or points of "quality o
 -	Communication is tiresome and not immediate
 
 5.	Checking for missing information
--	The consultant has to check whether an application is completed
--	Verify whether correct values have been provided (a digital concierge service to build up a connection with public authority is required for verification) 
--	Data authenticity is required in this stage to prevent an unauthentic application
+-	The consultant has to check whether an application is properly completed
+-	Verification is needed to check, whether correct values have been provided with the application - according to company policy. Labour instensive checks are needed, which most often require little in-depht knowledge by insurance experts and which binds resources 
+-	Data authenticity is required in this stage to prevent an unauthentic application and issues further down the process
 
-6.	Requesting missing information takes time and reduce the efficiency in completing the application process
+6.	Requesting missing information 
+-	After identifying missing or wrong information, the company needs to contact the customer. 
+-	This resulsts in additional labour costs, binding of resources, postal service (or other communication) cost, time loss and potentially irritated customers
 
-7.	Informing the customer about the status of their application nowadays still very manual. It takes time and occupying staff capacity to carry out productive tasks
+7.	Informing the customer about the status of their application 
+- 	To keep the customers interested and to avoid frustration, the insurance company needs to continuously inform the applicant about the state of her or his application
+- 	This process is not properly supportet by technical solutions and done manally. It is time and cost consuming and occupyies staff, which otherwise could carry out more productive and value generating tasks
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP_8.png)
 
