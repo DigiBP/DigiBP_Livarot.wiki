@@ -1,4 +1,6 @@
-In the AS-IS process a lot of manual labor tasks have to be done and are even less technical, than represented in the AS-IS-BPMN-Process smulated here. This can slow down the process significantly and is a source of possible failures.
+In the AS-IS process a lot of manual labor tasks have to be done and are even less technical, than represented in the AS-IS-BPMN-Process smulated here. This can slow down the process significantly and is a source of possible failures. There are further points of loss of time and loss of revenue, which can not be directly be shown in the process. Whenever the process continues to the next step or even changes pools, there is a time delay to be expected of at least some minutes, which can strech up to days. Especially when switching pools, which most often means postal services have to be included, the communication is delayed by hours to days. 
+
+Almost the whole process can be interpreted as an manual labor process - which, for simulation and optimization purposes, is made runnable on an IT-system. [An example for such a IT-System and tutorail can be found here.](https://github.com/DigiBP/digibp.github.io/wiki/Deployment-To-Heroku)
 
 ![AS-IS BPMN](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/examples/AS_IS.png)
 
@@ -67,19 +69,27 @@ Improvements are further, not-yet identified pain-points or points of "quality o
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP_9_12.png)
 
 
-9.	In case an application is ready for assessment, pain points for AS-IS process are
+9.	Asses application
+-	In case an application is ready for assessment, an expert checks the (potential) customer application accordiing to company policy
 -	The consultant is required to be up to date regarding the policy
 -	Humans errors are inevitable
--	Assessment's capacity from the human is limited, they cannot handle various policy at the same time and it's prone to error.
+-	Assessment's capacity from the human is limited, they can only handle a certain amount of policy changes and applications at a time, which means the task is prone to error.
+-	There is the additional possibility of subjectivity by humans - consultants might (unconsciously) make decisions which are not properly based on the policy
+-	Decisions are difficult to retrace and understand after some time - Since there are many points of failure, there is not one single, reliable point to fully understand past decisions. IT is also difficult to say if, at the time, current policies were applied.
 
-10.	In case of application rejection, informing a customer about the status of their application nowadays still very manual. It takes time and occupying staff capacity to carry out productive tasks.
+10.	Rejection of the application
+-	If the decision for an rejection of an application is made, the customer needs to be informed, which uses time and resources
+-	In the case of an complaint, it is difficult to retrace the decisio, as the stepts to the decision weren't properly traced if at all
 
-11.	Create an alternative offer whereby
+11.	Alternative is offered
+-	There exist cases, where the insurance consultant can't allow the initially desired insurance type, but another type according to the risk group of the customer
+-	Create an alternative offer whereby
 -	An insurer has no insight on how high is the interest from the customer regarding the alternative offer
 -	It takes time for the consultant to create the alternative offer
 -	The consultant need to arrange a meeting with the customer to go through the offer
 
-12.	In case of application rejection, informing a customer about the status of their application nowadays still very manual. It takes time and occupying staff capacity to carry out productive tasks.
+12.	Acceptance of the application
+-	In case of application rejection, informing a customer about the status of their application nowadays still very manual. It takes time and occupying staff capacity to carry out productive tasks.
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP13.png)
 
