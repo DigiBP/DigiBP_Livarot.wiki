@@ -14,15 +14,17 @@ The following list shows all the obvious **pain points** that exist and can be a
 
 ![](https://github.com/DigiBP/DigiBP_Livarot/blob/master/modelling/old_models/PP1_3.png)
 
+**Edit Note: Image needs to be adapted regarding the numbers. "Generate business key" is not relevant for the busin ess process. THat step is only needed to let it run on the server**
 
 1. Search for the appropriate insurance type and fill out the insurance application 
-- How does the customer know which insurance types exist an which one suits him?
-- A customer might misunderstand what to input into fields or forgets to fill out fields
-- A customer might enter an invalid value such as letters in an age field: "Twenty" instead of "20"
+- 	How does the customer know which insurance types exist an which one suits him?
+- 	A customer might misunderstand what to input into fields or forgets to fill out fields
+- 	A customer might enter an invalid value such as letters in an age field: "Twenty" instead of "20"
 
-2.	Sending information
--	Everything needs to be completed manually, for instance: meeting the consultant in person.
--	Communication is tiresome and not immediate
+2.	Sending information (the Insurance Application) to the company
+-	Everything needs to be done in person, for instance: the customer must ensure that the insurance company receives the application.
+-	Communication is tiresome for the customer and not immediate
+- 	The transportation of the application (Postal Service) or visting a company location might generate costs 
 
 3.	Noticing missing information and filling in the missing information
 -	Customers need to figure out why and what is the information is missing
