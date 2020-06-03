@@ -23,16 +23,3 @@ In essence, the health insurance paradigms shifted to a health coverage shopping
 Every step requires activities or further sub-processes as well as decisions:
 * Activities can follow a structured flow or like in the case of the offer negotiation can be adhoc.
 * Decisions can take place on both process level (e.g. respectively, what to do after the application has been evaluated as complete) and activity level (e.g. all the rules that need to be applied in the application assessment activity).
-
-#### AS-IS
-Firstly, the AS-IS process was modelled to be able to analyse the different **pain points**. Several **improvements** were identified to address the different **pain points**.
-More information can be found here: [AS-IS](https://github.com/DigiBP/DigiBP_Livarot/wiki/AS-IS)
-
-#### TO-BE
-Next, the AS-IS process was improved within several iterations with the goal to remove as many 
-non-digital and painful steps as possible. This lead to an almost fully digital process with
-less human interaction as needed.
-More information can be found here: [TO-BE](https://github.com/DigiBP/DigiBP_Livarot/wiki/TO-BE)
-
-#### Conclusion
-TODO
