@@ -2,6 +2,8 @@
 
 The scope of this project is to analyse the given health insurance application case described below and come up with a more digitalised and optimised solution.
 
+The project was conducted in the scope of the Master of Science Business Information Systems course "Digitalization of Business Processes" by Esther Höhne, Raphael Denz and Florian Rüegg for the University of Applied Sciences Northwestern Switzerland - School of Business.
+
 **Health insurance business model at a glance!**
 
 The health insurance business model was significantly disrupted by digital transformation. In combination with enormous changes in customer needs, new technologies are started to intensify competition to erode margins. Faster offers, a higher transparency and comparability, more personalised services and a simplified claims process are swiftly turn out to be the essential success factors. Likewise, customers expect digital experiences across all touch points in the customer journey. To accommodate these developments, the industry has begun to digitise its value chain. The results depicted four major tasks the health industry is facing: enhancing the customer experience, improving its business processes, offering new products, and preparing for the competition with other industries.
